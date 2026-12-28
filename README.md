@@ -42,7 +42,7 @@ I'm an **Information Technology undergraduate** passionate about building clean,
 | [Kairo](https://github.com/ReD9541/Kairo) | A day planner built around public transport | Kotlin, Jetpack Compose, Supabase |
 | [Flying shoot 'em up](https://github.com/ReD9541/GAM1009_Shootemup) | A space shooter with waves and a boss | Unreal Engine 5 |
 | [FinMe](https://github.com/ReD9541/FineMe) | A budgeting app | TypeScript, Expo, Firebase |
-| [DigiDiary](https://github.com/ReD9541/DigiDiary) | An iPhone journal with moods and streaks | Swift, UIKit, Firebase |
+| [DigiDiary](https://red9541.github.io/DigiDiary/) | An iPhone journal with moods and streaks | Swift, UIKit, Firebase |
 | [ReviewMate](https://github.com/ReD9541/ReviewMate_android) | Film reviews and a watchlist | Java, Room |
 
 The apps I make for my own home are on **[riteshd.site](https://riteshd.site/)**.
