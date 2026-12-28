@@ -43,7 +43,7 @@ I'm an **Information Technology undergraduate** passionate about building clean,
 | [Flying shoot 'em up](https://github.com/ReD9541/GAM1009_Shootemup) | A space shooter with waves and a boss | Unreal Engine 5 |
 | [FinMe](https://github.com/ReD9541/FineMe) | A budgeting app | TypeScript, Expo, Firebase |
 | [DigiDiary](https://red9541.github.io/DigiDiary/) | An iPhone journal with moods and streaks | Swift, UIKit, Firebase |
-| [ReviewMate](https://github.com/ReD9541/ReviewMate_android) | Film reviews and a watchlist | Java, Room |
+| [ReviewMate](https://red9541.github.io/ReviewMate_android/) | Film reviews and a watchlist | Java, Room |
 
 The apps I make for my own home are on **[riteshd.site](https://riteshd.site/)**.
 
